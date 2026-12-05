@@ -1,0 +1,44 @@
+{
+  "categories": [
+    "Coffee & Shakes",
+    "Sandwiches & Toasts",
+    "Pizza",
+    "Chinese",
+    "Street Food"
+  ],
+  "items": [
+    { "name": "French Coffee", "price": null, "veg": true, "jain": false, "category": "Coffee & Shakes" },
+    { "name": "Cold Coffee", "price": null, "veg": true, "jain": true, "category": "Coffee & Shakes" },
+    { "name": "Hot Coffee", "price": null, "veg": true, "jain": true, "category": "Coffee & Shakes" },
+    { "name": "Masala Chai", "price": null, "veg": true, "jain": false, "category": "Coffee & Shakes" },
+    { "name": "Oreo Shake", "price": null, "veg": true, "jain": true, "category": "Coffee & Shakes" },
+    { "name": "KitKat Shake", "price": null, "veg": true, "jain": true, "category": "Coffee & Shakes" },
+    { "name": "Chocolate Shake", "price": null, "veg": true, "jain": true, "category": "Coffee & Shakes" },
+
+    { "name": "Club Sandwich", "price": null, "veg": true, "jain": true, "category": "Sandwiches & Toasts" },
+    { "name": "Veg Grilled Sandwich", "price": null, "veg": true, "jain": false, "category": "Sandwiches & Toasts" },
+    { "name": "Cheese Chilli Sandwich", "price": null, "veg": true, "jain": true, "category": "Sandwiches & Toasts" },
+    { "name": "Cheese Toast", "price": null, "veg": true, "jain": true, "category": "Sandwiches & Toasts" },
+    { "name": "Garlic Bread", "price": null, "veg": true, "jain": false, "category": "Sandwiches & Toasts" },
+    { "name": "Masala Toast", "price": null, "veg": true, "jain": false, "category": "Sandwiches & Toasts" },
+
+    { "name": "Margherita Pizza", "price": null, "veg": true, "jain": true, "category": "Pizza" },
+    { "name": "Farmhouse Pizza", "price": null, "veg": true, "jain": false, "category": "Pizza" },
+    { "name": "Paneer Tikka Pizza", "price": null, "veg": true, "jain": false, "category": "Pizza" },
+    { "name": "Cheese Burst Pizza", "price": null, "veg": true, "jain": true, "category": "Pizza" },
+    { "name": "Tandoori Pizza", "price": null, "veg": true, "jain": false, "category": "Pizza" },
+
+    { "name": "Veg Manchurian (Dry / Gravy)", "price": null, "veg": true, "jain": false, "category": "Chinese" },
+    { "name": "Hakka Noodles", "price": null, "veg": true, "jain": false, "category": "Chinese" },
+    { "name": "Schezwan Fried Rice", "price": null, "veg": true, "jain": false, "category": "Chinese" },
+    { "name": "Chilli Paneer", "price": null, "veg": true, "jain": false, "category": "Chinese" },
+    { "name": "Jain Manchurian", "price": null, "veg": true, "jain": true, "category": "Chinese" },
+
+    { "name": "Bhajipav", "price": null, "veg": true, "jain": false, "category": "Street Food" },
+    { "name": "Jain Bhajipav", "price": null, "veg": true, "jain": true, "category": "Street Food" },
+    { "name": "Vada Pav", "price": null, "veg": true, "jain": false, "category": "Street Food" },
+    { "name": "Dabeli", "price": null, "veg": true, "jain": false, "category": "Street Food" },
+    { "name": "Masala Maggi", "price": null, "veg": true, "jain": false, "category": "Street Food" },
+    { "name": "French Fries", "price": null, "veg": true, "jain": false, "category": "Street Food" }
+  ]
+}
