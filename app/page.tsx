@@ -169,7 +169,7 @@ export default function Home() {
             className="absolute bottom-5 left-1/2 hidden -translate-x-1/2 text-cream/60 transition hover:text-tan sm:block"
             aria-label="Scroll to signature picks"
           >
-            <ArrowDownIcon className="h-6 w-6 animate-bounce" />
+            <ArrowDownIcon className="scroll-cue h-6 w-6" />
           </a>
         </section>
 

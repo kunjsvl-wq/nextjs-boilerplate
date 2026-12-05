@@ -65,3 +65,16 @@ body {
   background-image: radial-gradient(rgba(200, 162, 122, 0.08) 1px, transparent 1px);
   background-size: 4px 4px;
 }
+
+/* Hero scroll cue: gentle drift down with ease-out, no bounce */
+@keyframes scroll-cue {
+  0% { transform: translateY(-4px); opacity: 0; }
+  30% { opacity: 1; }
+  100% { transform: translateY(8px); opacity: 0; }
+}
+.scroll-cue {
+  animation: scroll-cue 2.2s cubic-bezier(0.22, 1, 0.36, 1) infinite;
+}
+@media (prefers-reduced-motion: reduce) {
+  .scroll-cue { animation: none; }
+}
